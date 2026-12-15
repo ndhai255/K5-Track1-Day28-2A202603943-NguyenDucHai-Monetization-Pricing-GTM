@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Nguyễn Đức Hải
+- Mã học viên: 2A202603943
+- Lớp: K5 · Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets (làm thẳng trên file [`ngay-28/3-cost-price.xlsx`](ngay-28/3-cost-price.xlsx))
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả từ quỹ lương ca tối (đang 18 triệu/tháng cho 2 tư vấn viên), 5.500đ cho mỗi hội thoại tư vấn trợ lý tự làm xong, không chuyển người.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có, chi phí đủ 4 lớp là 1.821đ mỗi hội thoại hoàn thành so với giá 5.500đ, biên lãi gộp 66,9%, và vẫn giữ 60% chừng nào containment còn trên 57,9% (eval hiện tại 70%).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Gặp chủ trung tâm ngay trong EduManager (1.200 trung tâm, partner-led, chia 30% ba tháng đầu rồi 10%), và họ tin vì trợ lý chỉ trả lời từ bảng học phí của chính trung tâm, trả lời sai thì không tính tiền, dữ liệu phụ huynh không dùng để huấn luyện.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,7 +115,7 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
+- Người đọc: <!-- CHƯA LÀM: nhờ một bạn cùng lớp đọc ngay-28/ONE-PAGER.md trong 2 phút, ghi tên hoặc "bạn cùng lớp" -->
 - Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
