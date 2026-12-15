@@ -16,7 +16,7 @@
 ## 3 · Gặp khách ở đâu
 
 - Pain moment: 8h sáng thứ Hai, chủ trung tâm thấy tin nhắn cuối tuần chưa trả lời trên màn hình Tuyển sinh EduManager → Điểm nhúng: nút "Bật trợ lý buổi tối" ngay tại đó
-- Kênh 90 ngày: Partner-led với EduManager (1.200 trung tâm; 444 USD/tháng, vùng chết; chia 30% ba tháng đầu rồi 10%, biên tháng 4 là 63,2%) · Ngân sách CAC: 92,7 triệu · Chi phí thật: 25 triệu nếu đi bán · Gấp: 3,7 lần
+- Kênh 90 ngày: Partner-led với EduManager (1.200 trung tâm; 444 USD/tháng, vùng chết, không ứng trước 25 triệu/khách cho sales; chia 30% ba tháng đầu rồi 10%, biên tháng 4 là 63,2%) · Ngân sách CAC: 92,7 triệu · Chi phí thật: 25 triệu nếu đi bán · Gấp: 3,7 lần
 - Tháng 1: 5 trung tâm pilot, đo containment thật · Tháng 2–3: 30 trung tâm trả tiền qua EduManager · Tháng 4+: sang ngách mới chỉ khi 25 trung tâm giữ 3 tháng
 
 ## 4 · Vì sao họ tin
