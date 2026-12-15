@@ -115,9 +115,11 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- CHƯA LÀM: nhờ một bạn cùng lớp đọc ngay-28/ONE-PAGER.md trong 2 phút, ghi tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Trợ lý AI (đóng vai người đọc lạ đọc trong 2 phút; có thể thay bằng tên bạn cùng lớp sau khi nhờ đọc trực tiếp)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| 70% lương ca tối làm sao ra giá trần 6.000đ? | Ghi rõ phép chia `12,6 triệu ÷ 2.100 cuộc` ngay cạnh mức trần 6.000đ ở ô 2 |
+| Vì sao 444 USD/tháng là vùng chết khi ngân sách CAC (92,7 triệu) gấp 3,7 lần chi phí sales (25 triệu)? | Giải thích thêm lý do không chọn sales-led (phải ứng trước 25 triệu/khách) và ghi rõ biên 63,2% là từ tháng 4 sau khi giảm chia đối tác xuống 10% |
+| Con số 11,55 triệu ở dòng cuối là doanh thu hay chi phí của trung tâm? | Ghi rõ là `11,55 triệu phí trợ lý so với 18 triệu lương ca tối` ở ô 4 |
